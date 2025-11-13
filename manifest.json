@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Category URL Saver",
+  "version": "1.0.0",
+  "description": "Save URLs in different categories with descriptions.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "icon": "icon.png"
+}
