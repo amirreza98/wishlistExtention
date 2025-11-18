@@ -97,7 +97,7 @@ The ISC License is functionally equivalent to the BSD 2-Clause and MIT licenses,
 
 ISC License
 
-Copyright (c) [Year] [Your Name or Company Name]
+Copyright (c) 2025 Amir Reza Azemati
 
 Permission to use, copy, modify, and/or distribute this software for any
 purpose with or without fee is hereby granted, provided that the above
